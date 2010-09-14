@@ -1,10 +1,5 @@
 Welcome to the BTDB wiki!
 
-Todo:
-- Limit Sector cache size and start deallocating long unused sectors <- in progress (partially done, but will need rewrite)
-- Key erase
-- Range key calculation
-- Allocation tree more levels (now just 1) 8MB max
-- Range key erase
-- Massive test suite
-- Multithreaded tests
+Todo list was moved to Issues.
+
+If you have any questions, please don't hesitate to ask me.
