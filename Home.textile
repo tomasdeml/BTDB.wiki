@@ -1,11 +1,11 @@
 Welcome to the BTDB wiki!
 
 Todo:
+- Limit Sector cache size and start deallocating long ununsed sectors <- in progress
 - BTree more levels (now just 2) over 700 key value pairs tested
 - Key erase
 - Range key calculation
 - Allocation tree more levels (now just 1) 8MB max
-- Limit Sector cache size and start deallocating long ununsed sectors
 - Range key erase
 - Massive test suite
 - Multithreaded tests
