@@ -1,5 +1,0 @@
-Welcome to the BTDB wiki!
-
-Todo list was moved to Issues.
-
-If you have any questions, please don't hesitate to ask me.
