@@ -1,31 +1,8 @@
 # Welcome to the BTDB wiki!
 
-Currently new development happens in unstable branch, so make sure to check it out.
+## Branch description:
 
-Look at this beautiful code:
+* master tries to be stable one
+* unstable is where new development happens and is merged to master when some interesting new features are finished.
 
-        public interface IPerson
-        {
-            string Name { get; set; }
-            uint Age { get; set; }
-        }
-
-        public void InsertPersonAndEnumerateInNextTransaction()
-        {
-            using (var tr = _db.StartTransaction())
-            {
-                var p = tr.Insert<IPerson>();
-                p.Name = "Bobris";
-                p.Age = 35;
-                tr.Commit();
-            }
-            using (var tr = _db.StartTransaction())
-            {
-                var p = tr.Enumerate<IPerson>().First();
-                Assert.AreEqual("Bobris", p.Name);
-                Assert.AreEqual(35, p.Age);
-            }
-        }
-
-
-If you have any questions, please don't hesitate to ask me.
+See README.md in root of unstable branch for actual details about this project.
