@@ -50,6 +50,7 @@ Now how to update age of our person:
     }
 
 Now we would like to delete our person:
+
     using(IObjectDBTransaction tr = db.StartWritingTransaction().Result)
     {
         var root=tr.Singleton<Root>();
