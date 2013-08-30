@@ -61,4 +61,4 @@ Now we would like to delete our person:
         tr.Commit();
     }
 
-Now more detailed description why person needs to be `Delete` manually in Dictionary itself in value is stored not object itself but just its Object id (`ulong`). You can store it object in more Dictionaries and it will preserve object identity, you can simulate Indexes by additional Dictionaries and you know that actual content of Person is stored just once. If you update person fields you don't need to update Dictionaries because updating object does not change its Object id.
+Now more detailed description why person needs to be `Delete` manually in Dictionary itself in value is stored not object itself but just its Object id (`ulong`). You can store this object in more Dictionaries and it will preserve object identity, you can simulate Indexes by additional Dictionaries and you know that actual content of Person is stored just once. If you update person fields you don't need to update Dictionaries because updating object does not change its Object id.
